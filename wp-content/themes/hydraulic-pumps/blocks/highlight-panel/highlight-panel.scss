@@ -48,6 +48,11 @@
 
 		.highlight-panel__top:not(.highlight-panel__top--has-aside) & {
 			padding-bottom: 0;
+
+			// No image beside it: the text can run wider
+			@include mq(medium) {
+				flex-basis: var(--container-width-s);
+			}
 		}
 
 		.wp-block-heading {
