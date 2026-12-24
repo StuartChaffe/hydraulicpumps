@@ -14,7 +14,7 @@
 	--leading-base: 1.55;
 	--leading-loose: 1.7;
 
-	--heading-letter-spacing: -3px;
+	--heading-letter-spacing: -2px; // Tightens as the h1 grows, below
 	--heading-letter-spacing-s: -1px;
 
 	--color-primary: #013473;
@@ -62,7 +62,7 @@
 	--z-nav-overlay: 600;
 	--z-modal: 700;
 
-	--text-size-3xl: 3.2rem;
+	--text-size-3xl: 2.25rem; // h1: steps up at medium and large
 	--text-size-2xl: 2rem;
 	--text-size-xl: 1.8rem;
 	--text-size-l: 1.5rem;
@@ -89,7 +89,8 @@
 	@include mq(medium) {
 		--gutter: 2rem;
 
-		--text-size-3xl: 3.2rem;
+		--heading-letter-spacing: -2.5px;
+		--text-size-3xl: 2.7rem;
 		--text-size-2xl: 2rem;
 		--text-size-xl: 1.8rem;
 		--text-size-l: 1.5rem;
@@ -108,6 +109,9 @@
 
 	@include mq(large) {
 		--gutter: 3rem;
+
+		--heading-letter-spacing: -3px;
+		--text-size-3xl: 3.2rem;
 	}
 	// @include mq(xlarge) {
 	// 	--text-size-3xl: 3.2rem;
